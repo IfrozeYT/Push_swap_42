@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: thsoulad <thsoulad@student.42.fr>          +#+  +:+       +#+        */
+/*   By: doallard <doallard@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/11 16:14:48 by thsoulad          #+#    #+#             */
-/*   Updated: 2026/11/30 14:27:54 by thsoulad         ###   ########.fr       */
+/*   Created: 2026/11/11 16:14:48 by username          #+#    #+#             */
+/*   Updated: 2026/12/03 19:20:50 by doallard         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -75,6 +75,7 @@ void	s_algo(t_stack **a, t_stack **b, t_bench **s);
 void	m_algo(t_stack **a, t_stack **b, t_bench **s);
 void	c_algo(t_stack **a, t_stack **b, t_bench **s);
 void	a_algo(t_stack **a, t_stack **b, t_bench **s);
+void	tiny_algo(t_stack **a, t_stack **b, t_bench **s);
 
 //disorder count
 double	disorder(t_stack *a);
